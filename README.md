@@ -1,25 +1,25 @@
-# ❤️ KarmaPay - Blockchain-Powered Campus Economy
+#  KarmaPay - Blockchain-Powered Campus Economy
 
 > **Where Every Payment Earns You Karma**
 
 KarmaPay is a revolutionary blockchain-powered payment platform designed specifically for university campuses. It combines traditional payments with a gamified karma reward system, creating a complete digital economy for students.
 
-## 🎯 **Key Features**
+##  **Key Features**
 
-### 💰 **Blockchain Payments**
+###  **Blockchain Payments**
 - Real SHM transactions on Shardeum Unstablenet
 - MetaMask wallet integration
 - QR code payments and scanning
 - Instant, low-cost transactions
 
-### ❤️ **Karma Reward System**
+###  **Karma Reward System**
 - Earn karma points for every payment
 - Tiered bonus rewards (5-100+ SHM)
 - Send karma points to others
 - Unlock campus perks and discounts
 - Leaderboard and rankings
 
-### 🎫 **NFT Ticketing**
+###  **NFT Ticketing**
 - Digital event tickets
 - Transfer and resell capabilities
 - QR code verification
@@ -31,13 +31,13 @@ KarmaPay is a revolutionary blockchain-powered payment platform designed specifi
 - Resource sharing
 - Payment splitting for materials
 
-### 📱 **PWA Technology**
+###  **PWA Technology**
 - Works offline
 - Installs like native app
 - Cross-platform compatibility
 - No app store required
 
-## 🚀 **Quick Start**
+##  **Quick Start**
 
 ### Prerequisites
 - Node.js 18+ 
@@ -77,7 +77,7 @@ Navigate to `http://localhost:3000`
 
 3. **Get Test SHM** from the official Discord faucet
 
-## 🎮 **How It Works**
+## **How It Works**
 
 ### 1. **Connect Wallet**
 - Connect your MetaMask wallet
@@ -102,7 +102,7 @@ Navigate to `http://localhost:3000`
 - Scan QR codes for payments
 - Track your karma activities
 
-## 💎 **Karma Reward Tiers**
+##  **Karma Reward Tiers**
 
 | Amount Sent | Base Karma | Bonus | Total | Multiplier |
 |-------------|------------|-------|-------|------------|
@@ -112,7 +112,7 @@ Navigate to `http://localhost:3000`
 | 50 SHM | 50 | 10 | 60 | 1.2x |
 | 100 SHM | 100 | 20 | 120 | 1.2x |
 
-## 🏆 **Karma Levels**
+## **Karma Levels**
 
 | Level | Karma Required | Perks |
 |-------|----------------|-------|
@@ -121,7 +121,7 @@ Navigate to `http://localhost:3000`
 | Karma Hero | 100-149 | Priority events, 15% discount |
 | Karma Master | 150+ | VIP access, all perks |
 
-## 🛠 **Tech Stack**
+## **Tech Stack**
 
 - **Frontend**: Next.js 14, React 18, TypeScript
 - **Styling**: Tailwind CSS
@@ -130,21 +130,21 @@ Navigate to `http://localhost:3000`
 - **PWA**: Service Worker, Manifest
 - **Icons**: Lucide React
 
-## 📱 **PWA Features**
+##  **PWA Features**
 
 - **Installable**: Add to home screen
 - **Offline**: Works without internet
 - **Push Notifications**: Real-time updates
 - **Responsive**: Works on all devices
 
-## 🔐 **Security**
+##  **Security**
 
 - **Non-custodial**: You control your keys
 - **Encrypted**: All data is encrypted
 - **Private**: No personal data collection
 - **Audited**: Security best practices
 
-## 🎯 **Use Cases**
+##  **Use Cases**
 
 - **Campus Payments**: Pay for food, books, services
 - **Study Groups**: Split costs for materials
@@ -152,7 +152,7 @@ Navigate to `http://localhost:3000`
 - **Peer-to-Peer**: Send money to friends
 - **Rewards**: Earn karma for helping others
 
-## 🚀 **Deployment**
+##  **Deployment**
 
 ### Vercel (Recommended)
 ```bash
@@ -172,7 +172,7 @@ docker build -t karmapay .
 docker run -p 3000:3000 karmapay
 ```
 
-## 🤝 **Contributing**
+##  **Contributing**
 
 1. Fork the repository
 2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
@@ -180,23 +180,15 @@ docker run -p 3000:3000 karmapay
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📄 **License**
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🎉 **Acknowledgments**
+##  **Acknowledgments**
 
 - Shardeum for the amazing blockchain network
 - Next.js team for the excellent framework
 - MetaMask for wallet integration
 - All contributors and testers
 
-## 📞 **Support**
 
-- **Email**: team@karmapay.app
-- **Discord**: discord.gg/karmapay
-- **Twitter**: @KarmaPayApp
-- **Website**: karmapay.app
 
 ## 🏆 **Hackathon**
 
